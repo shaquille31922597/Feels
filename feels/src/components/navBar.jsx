@@ -1,11 +1,12 @@
-import {NavLink} from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 
-export default function NavBar() {
+const NavBar=()=> {
     return (
         <nav>
-            <NavLink></NavLink>
-            <NavLink></NavLink>
-            <NavLink></NavLink>
+            <NavLink to="/">Home</NavLink>
+            <NavLink to "/feels">Feels</NavLink>
+            <NavLink to "/profile">Profile</NavLink>
         </nav>
     )
 }
+export default NavBar;
