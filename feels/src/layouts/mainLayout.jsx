@@ -1,14 +1,14 @@
 import {Outlet} from 'react-router-dom'
-import NavBar from './components/navBar'
+import NavBar from '../components/navBar'
+import Header from '../components/header'
+
 
 const MainLayout=()=> {
     return (
         <main>
-            <NavBar />
-            <section>
-                <Outlet />
-            </section>
-            <section></section>
+            <Header/>
+            <NavBar/>
+            <Outlet />
         </main>
     )
 }

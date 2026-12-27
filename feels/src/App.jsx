@@ -1,5 +1,10 @@
-import RoutePaths from './routes/routePaths'
+import RoutePaths from './routes/routePaths';
 
-export default function App() {
-  return <RoutePaths />
+const App=()=> {
+    return (
+        <>
+       <RoutePaths />
+       </>
+    )
 }
+export default App;

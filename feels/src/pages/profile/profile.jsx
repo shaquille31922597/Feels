@@ -1,8 +1,6 @@
 const Profile=()=> {
     return (
-        <div>
-        <h1>Profile</h1>
-        </div>
+        <h1 className="font-bold text-3xl">Profile</h1>
     )
 }
 export default Profile;

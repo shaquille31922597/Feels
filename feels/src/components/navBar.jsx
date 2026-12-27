@@ -1,11 +1,13 @@
-import { NavLink } from 'react-router-dom'
+import {NavLink} from 'react-router-dom';
 
 const NavBar=()=> {
     return (
         <nav>
-            <NavLink to="/">Home</NavLink>
-            <NavLink to "/feels">Feels</NavLink>
-            <NavLink to "/profile">Profile</NavLink>
+            <ul>
+            <li className="font-bold text-lg"><NavLink to="/">Chats</NavLink></li>
+            <li className="font-bold text-lg"><NavLink to="/feels">Feels</NavLink></li>
+            <li className="font-bold text-lg"><NavLink to="/profile">Profile</NavLink></li>
+            </ul>
         </nav>
     )
 }
